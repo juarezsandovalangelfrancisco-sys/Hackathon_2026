@@ -1,0 +1,31 @@
+{
+  "hola@gmail.com": {
+    "perfil": {
+      "nombre": "Usuario PepeNator",
+      "correo": "hola@gmail.com",
+      "telefono": "+52 55 1234 5678",
+      "nacimiento": "15/03/1995",
+      "foto": ""
+    },
+    "ajustes": {
+      "notif": true,
+      "ubic": true,
+      "tema": "Oscuro"
+    },
+    "pagos": [
+      "Efectivo"
+    ],
+    "ubicacion": "Tu ubicación actual",
+    "historial": [
+      {
+        "fecha": "2026-11-26",
+        "km": 5.2,
+        "kg": {
+          "PET": 20.0,
+          "Cartón": 12.0,
+          "Aluminio": 6.5
+        }
+      }
+    ]
+  }
+}
